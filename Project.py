@@ -1,5 +1,5 @@
 a = {
-    'ism': 'Sharipov Zafar',
+    'ism': 'Zafar',
     'yil': 1990,
     'joy': 'Toshkent',
     'umr': 30
